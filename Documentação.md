@@ -55,3 +55,9 @@ O sistema deve ser compatível com os principais navegadores (Chrome, Firefox, S
 
 ### RNF007 - Internacionalização e Localização
 O sistema deve ser projetado para suportar mais de um idioma e moeda, permitindo a adaptação fácil a diferentes mercados internacionais. Isso inclui a tradução de toda a interface e formatação de números, datas e moedas conforme a localidade do usuário através de práticas de internacionalização (i18n).
+
+# Restrições
+- O sistema deve ser desenvolvido com tecnologias compatíveis com navegadores modernos.
+- O sistema deve seguir a Lei Geral de Proteção de Dados (LGPD), garantindo a proteção dos dados pessoais dos usuários.
+- Apesar das restrições, o sistema deve passar por testes rigorosos (funcionais, de segurança e de desempenho) para garantir uma experiência confiável e segura ao usuário.
+- O sistema deve ser implementado e testado em um período de 6 meses.
