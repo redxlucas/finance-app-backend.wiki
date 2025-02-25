@@ -1,8 +1,8 @@
 # 📈 Requisitos Funcionais
-## RF001 - O sistema deve permitir que o usuário possa cadastrar, visualizar, apagar e editar seus gastos.
+### RF001 - O sistema deve permitir que o usuário possa cadastrar, visualizar, apagar e editar seus gastos.
 O usuário poderá inserir informações sobre seus gastos, como valor, data, categoria e descrição. Também poderá visualizar uma lista detalhada de todos os gastos registrados, editá-los quando necessário e removê-los caso não sejam mais relevantes.
 
-## RF002 - O sistema deve permitir que o usuário registre despesas fixas.
+### RF002 - O sistema deve permitir que o usuário registre despesas fixas.
 O usuário poderá cadastrar despesas fixas, como aluguel, assinaturas de serviços, contas de água e luz. O sistema possibilitará a visualização de previsões de pagamento, ajudando no planejamento financeiro.
 
 ## RF003 - O sistema deve permitir que o usuário possa filtrar seus gastos por um período de tempo e visualizar gráficos dinâmicos.
