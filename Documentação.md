@@ -9,7 +9,7 @@ O usuário poderá cadastrar despesas fixas, como aluguel, assinaturas de servi�
 ### RF003 – Filtrar gastos por período e exibir gráficos dinâmicos.
 O usuário poderá aplicar filtros para visualizar seus gastos em um intervalo de tempo específico (diário, semanal, mensal, anual ou personalizado). O sistema gerará gráficos dinâmicos para ajudar na análise visual dos gastos.
 
-RF004 – Criar metas financeiras personalizadas e acompanhar o progresso.
+### RF004 – Criar metas financeiras personalizadas e acompanhar o progresso.
 O usuário poderá estabelecer metas financeiras com base em categorias de gastos, definir valores limites e prazos para alcançar suas metas. O sistema fornecerá um acompanhamento do progresso em relação às metas estabelecidas.
 
 ### RF005 – Categorizar gastos para análises financeiras.
