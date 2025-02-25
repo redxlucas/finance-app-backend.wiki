@@ -1,4 +1,4 @@
-# 📈 Requisitos Funcionais
+# Requisitos Funcionais 📈
 
 ### RF001 – Cadastrar, visualizar, editar e excluir gastos.
 O usuário poderá inserir informações sobre seus gastos, como valor, data, categoria e descrição. Também poderá visualizar uma lista detalhada de todos os gastos registrados, editá-los quando necessário e removê-los caso não sejam mais relevantes.
@@ -33,7 +33,7 @@ O usuário poderá escolher a moeda utilizada no sistema (exemplo: BRL - Real, U
 ### RF011 – Ativar modo noturno para melhor conforto visual.
 O usuário poderá ativar o modo noturno, que ajustará as cores da interface para tons mais escuros, reduzindo o cansaço visual em ambientes com pouca iluminação. O sistema deve lembrar a preferência do usuário entre as sessões.
 
-# 🚀 Requisitos Não-Funcionais
+# Requisitos Não-Funcionais 🚀
 
 ### RNF001 - Usabilidade
 A interface do sistema deve ser intuitiva e de fácil utilização, proporcionando uma experiência agradável mesmo para usuários com pouca experiência em tecnologia. 
